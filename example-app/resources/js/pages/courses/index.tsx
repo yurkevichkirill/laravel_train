@@ -3,6 +3,7 @@ import { Head } from '@inertiajs/react';
 type Course = {
     slug: string;
     title: string;
+    description: string;
     level: string;
 };
 
@@ -48,6 +49,9 @@ export default function CourseCatalog({ courses }: CourseCatalogProps) {
 
                                     <p className="text-sm text-gray-500">
                                         Идентификатор: {course.slug}
+                                    </p>
+                                    <p className="mt-3 text-sm text-gray-600">
+                                        {course.description}
                                     </p>
                                 </article>
                             ))}
